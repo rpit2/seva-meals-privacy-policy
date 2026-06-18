@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal — Seva Meal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary:        '#0D2A3C',
+            primaryDark:    '#04121D',
+            primaryDeep:    '#1D4B68',
+            primaryLight:   '#4095C9',
+            primaryLightest:'#C2DEF9',
+            bgColor:        '#F5FAFF',
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .section-content h3 { font-size: 1rem; font-weight: 600; color: #0D2A3C; margin-bottom: 0.5rem; margin-top: 1.5rem; }
+    .section-content p  { font-size: 0.9375rem; color: #374151; line-height: 1.75; margin-bottom: 0.75rem; }
+    .section-content ul { list-style: none; padding: 0; margin-bottom: 0.75rem; }
+    .section-content ul li { font-size: 0.9375rem; color: #374151; line-height: 1.75; padding-left: 1.25rem; position: relative; }
+    .section-content ul li::before { content: ''; position: absolute; left: 0; top: 0.65rem; width: 6px; height: 6px; border-radius: 50%; background: #4095C9; }
+    .tab-btn { transition: all 0.2s ease; }
+    .tab-btn.active { background: #0D2A3C; color: #ffffff; }
+    .tab-btn:not(.active) { background: #ffffff; color: #0D2A3C; }
+    .page { display: none; }
+    .page.active { display: block; }
+    @media print { .no-print { display: none; } }
+  </style>
+</head>
+<body class="bg-bgColor font-sans min-h-screen">
+
+  <!-- NAV -->
+  <nav class="bg-primary sticky top-0 z-50 no-print">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-xl bg-primaryDeep flex items-center justify-center text-lg">🍱</div>
+        <div>
+          <div class="text-white font-semibold text-sm leading-none">Seva Meal</div>
+          <div class="text-primaryLightest text-xs mt-0.5">Food that carries kindness</div>
+        </div>
+      </div>
+      <div class="text-primaryLightest text-xs">Legal Documents</div>
+    </div>
+  </nav>
+
+  <main class="max-w-3xl mx-auto px-4 py-8 pb-20">
+
+    <!-- ─── PRIVACY POLICY ─── -->
+    <div id="page-privacy" class="page active">
+
+      <!-- hero -->
+      <div class="bg-primary rounded-2xl px-6 py-8 mb-8 text-white">
+        <div class="inline-flex items-center gap-2 bg-primaryDeep rounded-full px-3 py-1 text-xs text-primaryLightest mb-4">
+          <span>🔒</span> Last updated: June 2025
+        </div>
+        <h1 class="text-2xl font-bold mb-2">Privacy Policy</h1>
+        <p class="text-primaryLightest text-sm leading-relaxed">
+          At Seva Meal, your privacy matters as much as the meals we help rescue. Here is exactly what data we collect, why we collect it, and how we protect it.
+        </p>
+      </div>
+
+      <!-- quick summary chips -->
+      <div class="grid grid-cols-2 gap-3 mb-8">
+        <div class="bg-white rounded-xl border border-primaryLightest p-4 flex items-start gap-3">
+          <div class="w-9 h-9 rounded-lg bg-bgColor flex items-center justify-center text-lg flex-shrink-0">🚫</div>
+          <div>
+            <div class="text-xs font-600 text-primary font-semibold">No data selling</div>
+            <div class="text-xs text-gray-500 mt-0.5">We never sell your data to anyone, ever</div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-primaryLightest p-4 flex items-start gap-3">
+          <div class="w-9 h-9 rounded-lg bg-bgColor flex items-center justify-center text-lg flex-shrink-0">📍</div>
+          <div>
+            <div class="text-xs font-semibold text-primary">Location only in-app</div>
+            <div class="text-xs text-gray-500 mt-0.5">No background location tracking</div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-primaryLightest p-4 flex items-start gap-3">
+          <div class="w-9 h-9 rounded-lg bg-bgColor flex items-center justify-center text-lg flex-shrink-0">🔥</div>
+          <div>
+            <div class="text-xs font-semibold text-primary">Firebase secured</div>
+            <div class="text-xs text-gray-500 mt-0.5">Data stored on Google Firebase</div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-primaryLightest p-4 flex items-start gap-3">
+          <div class="w-9 h-9 rounded-lg bg-bgColor flex items-center justify-center text-lg flex-shrink-0">🗑️</div>
+          <div>
+            <div class="text-xs font-semibold text-primary">Delete anytime</div>
+            <div class="text-xs text-gray-500 mt-0.5">Full account deletion from Profile</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- sections -->
+      <div class="space-y-4">
+
+        <div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+          <button onclick="toggleSection('p1')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">1</span>
+              <span class="font-semibold text-primary text-sm">Information We Collect</span>
+            </div>
+            <span id="icon-p1" class="text-primaryLight text-lg transition-transform duration-200">﹢</span>
+          </button>
+          <div id="p1" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+            <p>We collect only what is necessary to connect donors, volunteers, and shelters effectively.</p>
+            <h3>Account information</h3>
+            <ul>
+              <li>Full name, email address, and phone number at registration</li>
+              <li>Profile photo if you choose to upload one</li>
+              <li>Your selected role — Donor or Volunteer</li>
+              <li>City and area for location-based matching</li>
+            </ul>
+            <h3>Donation data</h3>
+            <ul>
+              <li>Food title, type, quantity, and expiry details you enter</li>
+              <li>Pickup address for each donation post</li>
+              <li>Photos of food you upload at posting or delivery</li>
+              <li>Timestamps of all donation actions</li>
+            </ul>
+            <h3>Location data</h3>
+            <ul>
+              <li>Current location when you use the app to find nearby donations</li>
+              <li>Volunteer location updates during an active pickup mission</li>
+              <li>We do not collect location data when the app is closed</li>
+            </ul>
+            <h3>Device data</h3>
+            <ul>
+              <li>Device type and operating system version</li>
+              <li>App version and crash logs for debugging</li>
+              <li>FCM token for push notifications</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+          <button onclick="toggleSection('p2')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">2</span>
+              <span class="font-semibold text-primary text-sm">How We Use Your Information</span>
+            </div>
+            <span id="icon-p2" class="text-primaryLight text-lg">﹢</span>
+          </button>
+          <div id="p2" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+            <ul>
+              <li>To match donors with nearby available volunteers</li>
+              <li>To send push notifications about pickup status and delivery updates</li>
+              <li>To display your name and contact to your assigned volunteer only</li>
+              <li>To calculate and show your personal impact statistics</li>
+              <li>To allow NGOs and shelters to confirm food receipt</li>
+              <li>To identify and fix bugs and improve app performance</li>
+              <li>To send occasional service announcements (not marketing)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+          <button onclick="toggleSection('p3')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">3</span>
+              <span class="font-semibold text-primary text-sm">Information We Share</span>
+            </div>
+            <span id="icon-p3" class="text-primaryLight text-lg">﹢</span>
+          </button>
+          <div id="p3" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+            <p>We share the minimum information needed for the app to function. We do not sell, rent, or trade your data.</p>
+            <h3>Between users</h3>
+            <ul>
+              <li>Donor's name and pickup address is shared with their assigned volunteer only</li>
+              <li>Volunteer's name and status is visible to the donor during an active pickup</li>
+              <li>Your phone number is shared only after a volunteer accepts a pickup</li>
+            </ul>
+            <h3>Third party services</h3>
+            <ul>
+              <li>Google Firebase — authentication, database, and storage</li>
+              <li>Google Maps — location and routing features</li>
+              <li>Firebase Cloud Messaging — push notifications</li>
+            </ul>
+            <p>We do not share your data with advertisers, data brokers, or any commercial third party.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+          <button onclick="toggleSection('p4')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">4</span>
+              <span class="font-semibold text-primary text-sm">Data Retention & Deletion</span>
+            </div>
+            <span id="icon-p4" class="text-primaryLight text-lg">﹢</span>
+          </button>
+          <div id="p4" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+            <ul>
+              <li>Your data is retained as long as your account remains active</li>
+              <li>You can delete your account at any time from Profile → Account → Delete account</li>
+              <li>On account deletion, all personal data is permanently removed within 30 days</li>
+              <li>Aggregated, anonymised statistics may be retained for app improvement</li>
+              <li>You can contact us to request a copy of your data at any time</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+          <button onclick="toggleSection('p5')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">5</span>
+              <span class="font-semibold text-primary text-sm">Children's Privacy</span>
+            </div>
+            <span id="icon-p5" class="text-primaryLight text-lg">﹢</span>
+          </button>
+          <div id="p5" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+            <p>Seva Meal is not intended for users under the age of 13. We do not knowingly collect personal information from children. If you believe a child has registered, please contact us and we will promptly delete the account.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-primaryLightest overflow-hidden">
+          <button onclick="toggleSection('p6')" class="w-full flex items-center justify-between px-5 py-4 text-left">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-bgColor flex items-center justify-center text-sm font-semibold text-primaryLight">6</span>
+              <span class="font-semibold text-primary text-sm">Changes to This Policy</span>
+            </div>
+            <span id="icon-p6" class="text-primaryLight text-lg">﹢</span>
+          </button>
+          <div id="p6" class="hidden px-5 pb-5 section-content border-t border-primaryLightest pt-4">
+            <p>We may update this policy from time to time. When we do, we will update the date at the top of this page and notify you via the app or email if the changes are significant. Continued use of the app after changes means you accept the updated policy.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- contact card -->
+      <div class="mt-8 bg-primaryDeep rounded-2xl p-6 text-white">
+        <div class="text-sm font-semibold mb-1">Questions about privacy?</div>
+        <div class="text-primaryLightest text-sm mb-3">We are happy to clarify anything in this policy.</div>
+        <a href="mailto:privacy@sevameal.in" class="inline-flex items-center gap-2 bg-primaryLightest text-primary text-sm font-semibold px-4 py-2 rounded-xl">
+          ✉️ privacy@sevameal.in
+        </a>
+      </div>
+
+    </div>
+    <!-- end privacy -->
+
+
+  </main>
+
+  <!-- footer -->
+  <footer class="bg-primary text-center py-6 mt-4 no-print">
+    <div class="text-primaryLightest text-xs">© 2025 Seva Meal · Food that carries kindness</div>
+    <div class="text-primaryDeep text-xs mt-1">Built with Flutter & Firebase · Mumbai, India</div>
+  </footer>
+
+  <script>
+    function switchTab(tab) {
+      document.getElementById('page-privacy').classList.toggle('active', tab === 'privacy');
+      document.getElementById('page-terms').classList.toggle('active', tab === 'terms');
+      document.getElementById('tab-privacy').classList.toggle('active', tab === 'privacy');
+      document.getElementById('tab-terms').classList.toggle('active', tab === 'terms');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleSection(id) {
+      const el = document.getElementById(id);
+      const icon = document.getElementById('icon-' + id);
+      const isOpen = !el.classList.contains('hidden');
+      el.classList.toggle('hidden', isOpen);
+      icon.textContent = isOpen ? '﹢' : '﹣';
+    }
+  </script>
+</body>
+</html>
